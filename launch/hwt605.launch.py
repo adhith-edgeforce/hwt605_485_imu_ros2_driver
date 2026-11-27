@@ -6,7 +6,7 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     args = [
-        DeclareLaunchArgument('port', default_value='/dev/ttyUSB0'),
+        DeclareLaunchArgument('port', default_value='/dev/ttyIMU'),
         DeclareLaunchArgument('baud', default_value='230400'),
         DeclareLaunchArgument('frame_id', default_value='imu_link'),
     ]
